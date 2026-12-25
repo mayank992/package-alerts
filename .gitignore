@@ -1,4 +1,3 @@
-node_modules
-.yarn
+node_modules/
 .npmrc
 .yarnrc.yml

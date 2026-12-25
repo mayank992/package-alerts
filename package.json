@@ -1,20 +1,20 @@
 {
   "name": "package-alerts",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Checks that every package a Yarn project installs is still available, and that private package names are not claimed on the public npm registry",
   "license": "MIT",
   "private": true,
-  "workspaces": [
-    "packages/test"
-  ],
-  "dependencies": {
-    "@sprinklrjs/spaceweb": "^13.30.0",
-    "downshift": "3.5.0",
-    "react": "18.2",
-    "replace": "^1.2.2",
-    "test": "workspace:^"
+  "type": "module",
+  "bin": "src/cli.ts",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc"
   },
   "devDependencies": {
-    "webpack": "^5.97.1"
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
   }
 }
